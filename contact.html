@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Computer Applications Department</title>
+    <meta name="description" content="Contact the Computer Applications Department for academic and general enquiries.">
+    <script>
+        try {
+            var savedTheme = localStorage.getItem('theme');
+            if (savedTheme) document.documentElement.setAttribute('data-bs-theme', savedTheme);
+        } catch (e) { }
+    </script>
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="assets/img/favicon.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="department-nav">
+        <nav class="navbar navbar-expand-lg navbar-light container py-3" aria-label="Main navigation">
+            <a class="navbar-brand" href="index.html"><span class="brand-mark"><i class="bi bi-mortarboard-fill"
+                        aria-hidden="true"></i></span><span>Computer Applications<span
+                        class="brand-sub">Department</span></span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#departmentNavigation" aria-controls="departmentNavigation" aria-expanded="false"
+                aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="departmentNavigation">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" aria-current="page" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item ms-lg-2"><button class="theme-toggle" id="themeToggle" type="button"
+                            aria-label="Switch colour theme"><i class="bi bi-moon-stars"></i></button></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-department btn-sm mt-2 mt-lg-0"
+                            href="contact.html">Contact Us <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Page banner -->
+        <section class="page-banner">
+            <div class="container">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Contact</li>
+                    </ol>
+                </nav>
+                <div class="eyebrow">Connect with us</div>
+                <h1>Contact the department</h1>
+                <p>For programme information, academic enquiries or questions about department activities, use the
+                    sample contact details below as a guide.</p>
+            </div>
+        </section>
+        <!-- Contact information -->
+        <section class="section-space">
+            <div class="container">
+                <div class="row g-4 mb-5">
+                    <div class="col-12 col-md-4 col-lg-4">
+                        <article class="contact-card"><i class="bi bi-geo-alt" aria-hidden="true"></i>
+                            <h3>Visit</h3>
+                            <address>College campus, Delhi</address>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-4 col-lg-4">
+                        <article class="contact-card"><i class="bi bi-envelope" aria-hidden="true"></i>
+                            <h3>Email</h3>
+                            <p>info@gmail.com</p>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-4 col-lg-4">
+                        <article class="contact-card"><i class="bi bi-telephone" aria-hidden="true"></i>
+                            <h3>Phone</h3>
+                            <p>+91 1234567890</p>
+                        </article>
+                    </div>
+                </div>
+                <div class="row g-5">
+                    <div class="col-lg-7">
+                        <div class="section-heading mb-4">
+                            <div class="eyebrow">Send an enquiry</div>
+                            <h2>How can we help?</h2>
+                            <p>Fill in the form below. This is a front-end demo, so nothing is sent or stored.</p>
+                        </div>
+                        <div id="formStatus"></div>
+                        <form id="contactForm" action="#" method="get" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="contactName" class="form-label fw-semibold">Full name</label>
+                                    <input class="form-control" type="text" id="contactName" name="name"
+                                        placeholder="Your name" autocomplete="name">
+                                    <div class="invalid-feedback"></div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contactEmail" class="form-label fw-semibold">Email address</label>
+                                    <input class="form-control" type="email" id="contactEmail" name="email"
+                                        placeholder="you@example.com" autocomplete="email">
+                                    <div class="invalid-feedback"></div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contactPhone" class="form-label fw-semibold">Phone <span
+                                            class="text-muted-custom fw-normal">(optional)</span></label>
+                                    <input class="form-control" type="tel" id="contactPhone" name="phone"
+                                        placeholder="10 digit mobile number" autocomplete="tel">
+                                    <div class="invalid-feedback"></div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contactType" class="form-label fw-semibold">Enquiry type</label>
+                                    <select class="form-select" id="contactType" name="type">
+                                        <option value="">Select a topic</option>
+                                        <option>Admissions</option>
+                                        <option>Events</option>
+                                        <option>Academics</option>
+                                        <option>Other</option>
+                                    </select>
+                                    <div class="invalid-feedback"></div>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contactSubject" class="form-label fw-semibold">Subject</label>
+                                    <input class="form-control" type="text" id="contactSubject" name="subject"
+                                        placeholder="What is your enquiry about?">
+                                    <div class="invalid-feedback"></div>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contactMessage" class="form-label fw-semibold">Message</label>
+                                    <textarea class="form-control" id="contactMessage" name="message" rows="5"
+                                        placeholder="Write your message..." maxlength="500"></textarea>
+                                    <div class="invalid-feedback"></div>
+                                    <small class="d-block text-end text-muted-custom mt-1" id="messageCount">0 / 500</small>
+                                </div>
+                                <div class="col-12">
+                                    <button class="btn btn-department" type="submit">Submit enquiry <i
+                                            class="bi bi-arrow-right ms-1"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="section-heading mb-4">
+                            <div class="eyebrow">Find us</div>
+                            <h2>Campus location</h2>
+                           </div>
+                       
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d448193.9506222932!2d76.7635614760744!3d28.64428744898171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x37205b715389640!2sDelhi!5e0!3m2!1sen!2sin!4v1794743920031!5m2!1sen!2sin" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                       
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- FOOTER -->
+    <footer class="department-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <h2 class="h5 mb-3">Computer Applications Department</h2>
+                    <p class="mb-0">A learning community focused on computing fundamentals, practical skills and
+                        thoughtful problem-solving. Replace this sample introduction with your institution's approved
+                        department profile.</p>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h3>Explore</h3>
+                    <ul class="list-unstyled d-grid gap-2">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h3>Department</h3>
+                    <ul class="list-unstyled d-grid gap-2">
+                        <li><a href="about.html#faculty">Faculty</a></li>
+                        <li><a href="about.html#facilities">Facilities</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h3>Contact</h3>
+                    <p class="mb-1"><i class="bi bi-geo-alt me-2"></i>College campus, Delhi</p>
+                    <p class="mb-1"><i class="bi bi-envelope me-2"></i>info@gmail.com</p>
+                    <p class="mb-0"><i class="bi bi-telephone me-2"></i>+91 1234567890</p>
+                </div>
+            </div>
+            <div class="footer-bottom text-center"><span>© 2026
+                    Computer Applications Department. Sample academic project.</span></div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <button class="back-top" id="backTop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

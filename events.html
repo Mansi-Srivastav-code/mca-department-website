@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Events | Computer Applications Department</title>
+    <meta name="description"
+        content="Explore sample technical workshops, seminars, coding activities and department events.">
+    <script>
+        try {
+            var savedTheme = localStorage.getItem('theme');
+            if (savedTheme) document.documentElement.setAttribute('data-bs-theme', savedTheme);
+        } catch (e) { }
+    </script>
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="assets/img/favicon.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="department-nav">
+        <nav class="navbar navbar-expand-lg navbar-light container py-3" aria-label="Main navigation">
+            <a class="navbar-brand" href="index.html"><span class="brand-mark"><i class="bi bi-mortarboard-fill"
+                        aria-hidden="true"></i></span><span>Computer Applications<span
+                        class="brand-sub">Department</span></span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#departmentNavigation" aria-controls="departmentNavigation" aria-expanded="false"
+                aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="departmentNavigation">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" aria-current="page" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="events.html">Events</a></li>
+                    <li class="nav-item"><a class="nav-link " href="gallery.html">Gallery</a></li>
+                    <li class="nav-item ms-lg-2"><button class="theme-toggle" id="themeToggle" type="button"
+                            aria-label="Switch colour theme"><i class="bi bi-moon-stars"></i></button></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-department btn-sm mt-2 mt-lg-0"
+                            href="contact.html">Contact Us <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main id="main-content">
+        <!-- Page banner -->
+        <section class="page-banner">
+            <div class="container">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Events</li>
+                    </ol>
+                </nav>
+                <div class="eyebrow">Department activities</div>
+                <h1>Events and experiences</h1>
+                <p>Workshops, discussions and student activities create space to explore computing beyond regular
+                    coursework.</p>
+            </div>
+        </section>
+        <!-- Upcoming events -->
+        <section class="section-space">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-8">
+                        <div class="section-heading mb-4">
+                            <div class="eyebrow">Calendar preview · sample content</div>
+                            <h2>Department events</h2>
+                            <p>Dates and event details below are illustrative. Confirm the schedule with your department
+                                before publishing.</p>
+                        </div>
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-7">
+                                <label for="eventSearch" class="visually-hidden">Search events</label>
+                                <input type="search" class="form-control" id="eventSearch"
+                                    placeholder="Search events by title or keyword">
+                            </div>
+                            <div class="col-md-5">
+                                <label for="eventSort" class="visually-hidden">Sort events</label>
+                                <select class="form-select" id="eventSort">
+                                    <option value="asc">Date: earliest first</option>
+                                    <option value="desc">Date: latest first</option>
+                                    <option value="title">Title: A to Z</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="filter-bar d-flex flex-wrap gap-2 mb-2" id="eventFilters" role="group"
+                            aria-label="Filter events by category">
+                            <button type="button" class="btn filter-btn active" data-filter="all">All</button>
+                            <button type="button" class="btn filter-btn" data-filter="workshop">Workshops</button>
+                            <button type="button" class="btn filter-btn" data-filter="coding">Coding</button>
+                            <button type="button" class="btn filter-btn" data-filter="lecture">Lectures</button>
+                            <button type="button" class="btn filter-btn" data-filter="seminar">Seminars</button>
+                            <button type="button" class="btn filter-btn" data-filter="activity">Student activities</button>
+                        </div>
+                        <p class="small text-muted-custom mb-0" id="eventCount" aria-live="polite"></p>
+                        <div id="eventList">
+                        <article class="event-row" data-date="2026-12-05" data-category="workshop">
+                            <div class="event-date"><span>Dec</span><strong>05</strong><span>2026</span></div>
+                            <div>
+                                <div class="event-meta">TECHNICAL WORKSHOP</div>
+                                <h3>Introduction to Web Development</h3>
+                                <p>A beginner-friendly session covering how HTML, CSS and responsive frameworks come together to build a website.</p>
+                            </div>
+                        </article>
+                        <article class="event-row" data-date="2027-01-16" data-category="coding">
+                            <div class="event-date"><span>Jan</span><strong>16</strong><span>2027</span></div>
+                            <div>
+                                <div class="event-meta">CODING ACTIVITY</div>
+                                <h3>Problem-Solving Challenge</h3>
+                                <p>Students work individually or in small teams to practise logic, algorithmic thinking and clear explanations.</p>
+                            </div>
+                        </article>
+                        <article class="event-row" data-date="2027-02-10" data-category="lecture">
+                            <div class="event-date"><span>Feb</span><strong>10</strong><span>2027</span></div>
+                            <div>
+                                <div class="event-meta">GUEST LECTURE</div>
+                                <h3>Careers and Emerging Technologies</h3>
+                                <p>A discussion on technology pathways, changing industry expectations and the value of continuous learning.</p>
+                            </div>
+                        </article>
+                        <article class="event-row" data-date="2027-03-06" data-category="workshop">
+                            <div class="event-date"><span>Mar</span><strong>06</strong><span>2027</span></div>
+                            <div>
+                                <div class="event-meta">TECHNICAL WORKSHOP</div>
+                                <h3>Git and GitHub for Beginners</h3>
+                                <p>Hands-on introduction to version control, repositories and publishing a small project online.</p>
+                            </div>
+                        </article>
+                        <article class="event-row" data-date="2027-03-22" data-category="coding">
+                            <div class="event-date"><span>Mar</span><strong>22</strong><span>2027</span></div>
+                            <div>
+                                <div class="event-meta">CODING ACTIVITY</div>
+                                <h3>Mini Hackathon</h3>
+                                <p>A one-day team event where students build a small working project from a given problem statement.</p>
+                            </div>
+                        </article>
+                        <article class="event-row" data-date="2026-11-18" data-category="seminar">
+                            <div class="event-date"><span>Nov</span><strong>18</strong><span>2026</span></div>
+                            <div>
+                                <div class="event-meta">SEMINAR</div>
+                                <h3>Cyber Safety Awareness</h3>
+                                <p>Practical advice on passwords, phishing messages and keeping personal data safe online.</p>
+                            </div>
+                        </article>
+                        <article class="event-row" data-date="2026-10-21" data-category="seminar">
+                            <div class="event-date"><span>Oct</span><strong>21</strong><span>2026</span></div>
+                            <div>
+                                <div class="event-meta">SEMINAR</div>
+                                <h3>Responsible Use of Digital Technology</h3>
+                                <p>A student seminar exploring digital citizenship, privacy and responsible online participation.</p>
+                            </div>
+                        </article>
+                        <article class="event-row" data-date="2026-08-12" data-category="activity">
+                            <div class="event-date"><span>Aug</span><strong>12</strong><span>2026</span></div>
+                            <div>
+                                <div class="event-meta">STUDENT ACTIVITY</div>
+                                <h3>Department Orientation</h3>
+                                <p>An introduction to department facilities, learning expectations and student support resources.</p>
+                            </div>
+                        </article>
+                        </div>
+                        <p class="empty-note d-none" id="eventEmpty">No events match your search. Try another category or keyword.</p>
+                    </div>
+                    <aside class="col-lg-4">
+                        <div class="photo-card mb-4"><img src="assets/img/dep2.webp"
+                                alt="Students collaborating during a technology workshop">
+                            <div class="photo-copy">
+                                <h3>Technical workshops</h3>
+                                <p>Hands-on sessions help students connect classroom concepts with practical tasks.</p>
+                            </div>
+                        </div>
+                        <div class="content-panel">
+                            <div class="eyebrow">Get involved</div>
+                            <h3 class="mt-2">Have an activity in mind?</h3>
+                            <p class="mb-3">Contact the department office to ask about student participation, event
+                                proposals or upcoming schedules.</p><a class="btn btn-department"
+                                href="contact.html">Contact us</a>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- FOOTER -->
+    <footer class="department-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <h2 class="h5 mb-3">Computer Applications Department</h2>
+                    <p class="mb-0">A learning community focused on computing fundamentals, practical skills and
+                        thoughtful problem-solving. Replace this sample introduction with your institution's approved
+                        department profile.</p>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h3>Explore</h3>
+                    <ul class="list-unstyled d-grid gap-2">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h3>Department</h3>
+                    <ul class="list-unstyled d-grid gap-2">
+                        <li><a href="about.html#faculty">Faculty</a></li>
+                        <li><a href="about.html#facilities">Facilities</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h3>Contact</h3>
+                    <p class="mb-1"><i class="bi bi-geo-alt me-2"></i>College campus, Delhi</p>
+                    <p class="mb-1"><i class="bi bi-envelope me-2"></i>info@gmail.com</p>
+                    <p class="mb-0"><i class="bi bi-telephone me-2"></i>+91 1234567890</p>
+                </div>
+            </div>
+            <div class="footer-bottom text-center"><span>© 2026
+                    Computer Applications Department. Sample academic project.</span></div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <button class="back-top" id="backTop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
